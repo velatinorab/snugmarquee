@@ -40,16 +40,36 @@ void sort_small() {
     (void)values[0];
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int sable_maple();
-extern "C" void amber_compass();
-extern "C" void lunar_thorn();
+extern "C" void bright_delta();
+extern "C" void placid_willow();
+extern "C" void frost_summit();
 
 int main() {
     max_of_two();
     count_spaces();
     count_bits();
     sort_small();
-    amber_compass();
-    lunar_thorn();
+    char_frequency();
+    leading_zeros();
+    bright_delta();
+    placid_willow();
+    frost_summit();
     return sable_maple();
 }
